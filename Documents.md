@@ -3,7 +3,8 @@ A place with pointers to part, manuals, data sheets, tutorials and code referenc
 # Parts
 ## AdaFruit
 ### [DS18B20](https://www.adafruit.com/product/381) waterproof temperature sensor
-This requires two libraries.  [OneWire](http://www.pjrc.com/teensy/td_libs_OneWire.html) and [Dallas Temperature Control Library](http://www.milesburton.com/?title=Dallas_Temperature_Control_Library).  Do not forget the 4.7k ohm resistor to provide a signal pull up from DATA to VCC.  [Integration](https://github.com/jr3cermak/greenhouse-weather/wiki/Integration-DS18B20) 
+This requires two libraries.  [OneWire](http://www.pjrc.com/teensy/td_libs_OneWire.html) and [Dallas Temperature Control Library](http://www.milesburton.com/?title=Dallas_Temperature_Control_Library).  Do not forget the 4.7k ohm resistor to provide a signal pull up from DATA to VCC.  
+* [Integration](https://github.com/jr3cermak/greenhouse-weather/wiki/Integration-DS18B20) 
 ## Arduino
 ### [Mega 2560](https://www.arduino.cc/en/Main/arduinoBoardMega2560)
 ## DROK
@@ -18,3 +19,7 @@ For this project, we have the [Sensor Kit](https://docs.particle.io/datasheets/p
 For this project, we need to remap some pins to the Arduino Mega 2560.
 ### XBee 2mW RPSMA - Series 2 (ZigBee Mesh) [WRL-10416](https://www.sparkfun.com/products/10416)
 These are setup using the [XBee Explorer USB/WRL-11812](https://www.sparkfun.com/products/11812) and then mounted on a [XBee Shield/WRL-12847](https://www.sparkfun.com/products/12847) for development.
+## Unknown vendor
+### YL-69
+I am not sure where I picked this sensor up.  We will need multiple points in which to sense if the soil needs watering from the drip irrigation system.  
+* [Integration](https://github.com/jr3cermak/greenhouse-weather/wiki/Integration-YL-69)
