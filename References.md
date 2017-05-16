@@ -17,10 +17,14 @@ Good references found along the way while trying to complete this project.
 ## Reference
 * [Ubidots](https://community.particle.io/t/new-library-for-ubidots/22487)
 
-
 # Peter Vis
 * [Electronic Engineering](http://www.petervis.com/Electronics.html)
 * [Databook Library](http://www.petervis.com/electronics/Vis_Data_Book_Library.html)
 
 # General links
+* [Particle Firmware ChangeLog](https://github.com/spark/firmware/blob/develop/CHANGELOG.md)
 * [High-Power Control: Arduino + N-Channel MOSFET](http://bildr.org/2012/03/rfp30n06le-arduino/)
+
+# Hardware
+## I2C
+* [ControlEverything](https://shop.controleverything.com/)
