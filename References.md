@@ -2,19 +2,30 @@
 Good references found along the way while trying to complete this project.
 
 # Particle Community Forum
+## Similar/related project information
+* [Multifunction Greenhouse Controller](https://community.particle.io/t/designing-a-multifuction-greenhouse-controller/30912/5)
+  * [MQTT](https://mosquitto.org/)
+  * [Node-Red](https://nodered.org/)
+    * [big-timer](http://tech.scargill.net/big-timer/)
+* [Weather Station Project](https://community.particle.io/t/weather-station-project/399)
+* [Record rain in deep sleep?](https://community.particle.io/t/how-to-keep-track-of-rain-with-photon-and-deep-sleep/19439/6)
+* [Watchdog](https://community.particle.io/t/code-not-working-after-15-days-in-the-field/32767)
 ## Parts
 * [Brass Liquid Solenoid](https://community.particle.io/t/using-brass-liquid-solenoid-valve-from-a-photon/32707)
   * [MOSFET](https://www.sparkfun.com/products/10213)
   * [Voltage Regulator](https://www.adafruit.com/product/2164)
-
 ## Programming Tips
 * [Class Function Callback](https://community.particle.io/t/particle-subscribe-using-a-class-function-as-the-callback/32685)
+* [Measuring time between pump runs](https://community.particle.io/t/measuring-time-between-pump-runs/29932)
 ### Photon
 * [Antenna selection](https://docs.particle.io/reference/firmware/photon/#selectantenna-antenna-)
 ### General pitfalls
 * [Stack overflow](https://community.particle.io/t/wifi-lost-when-stack-grows-too-large/32699)
 
 ## Reference
+* I2C
+  * [I2C requestFrom() - how to read > 32 bytes](https://community.particle.io/t/solved-i2c-requestfrom-how-to-read-32-bytes/25615)
+* [CWOP-Particle](https://community.particle.io/t/introducing-cwop-particle/27487)
 * [Ubidots](https://community.particle.io/t/new-library-for-ubidots/22487)
 
 # Peter Vis
