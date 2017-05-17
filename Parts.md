@@ -5,6 +5,7 @@ Quick table
 PartID             Vendor                 Description
 ------             ------                 -----------
 925-1418           La Crosse Technology   Sensor Protection Shield with Mount
+95Y0639            Newark element14       BBBWL-SC-562 BeagleBone Black Wireless, WiFi and Bluetooth, AM335x
 AM2302             AdaFruit               Temperature-humidity sensor (wired DHT22)
 DEV-11061          SparkFun               Arduino Mega 2560 R3
 FW0814             WHALE                  WaterMaster Automatic Pressure Pump - 8L - 30PSI - 12V
@@ -19,11 +20,17 @@ WRL-12847          SparkFun               (2) XBee Shield
                    Particle               Electron Sensor Kit
                    Particle               Photon
 ??                 ??                     Float Switch w / 10 ft Cable, Septic System, Sump Pump, Water Tank
+??                 ??                     12VDC xxxAh car/sealed battery (main power)
 ```
 # Part links
+* [95Y0639](https://www.newark.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15003)
 * [AM2302](https://www.adafruit.com/product/393) or [DHT22](https://www.adafruit.com/product/385)
 * [LM2596](http://www.droking.com/drok-great-handy-volt-buck-converter-with-voltmeter-creates-easy-convenient-voltage-regulation/)
 * [TS-45](http://www.morningstarcorp.com/products/tristar/)
+* [WRL-00558](https://www.sparkfun.com/products/558)
+* [WRL-10416](https://www.sparkfun.com/products/10416)
+* [WRL-11812](https://www.sparkfun.com/products/11812)
+* [WRL-12847](https://www.sparkfun.com/products/12847)
 
 # Vendors
 * [DROK](http://www.droking.com/)
