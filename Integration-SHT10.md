@@ -11,6 +11,8 @@ A14: green / blue wire (Data)
 A13: yellow wire (Clock)
 5V : red wire (VCC)
 GND: black or green wire (Ground)
+
+NOTE: Do not forget the 4.7k ohm pull up resistor between A14 and VCC.
 ```
 ## Code
 * Which library to use?
