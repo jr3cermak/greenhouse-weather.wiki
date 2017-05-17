@@ -18,6 +18,7 @@ Good references found along the way while trying to complete this project.
 * [Brass Liquid Solenoid](https://community.particle.io/t/using-brass-liquid-solenoid-valve-from-a-photon/32707)
   * [MOSFET](https://www.sparkfun.com/products/10213)
   * [Voltage Regulator](https://www.adafruit.com/product/2164)
+* [Multiple DS18B20](https://community.particle.io/t/multiple-ds18b20-with-photon/13332)
 ## Programming Tips
 * [Class Function Callback](https://community.particle.io/t/particle-subscribe-using-a-class-function-as-the-callback/32685)
 * [Measuring time between pump runs](https://community.particle.io/t/measuring-time-between-pump-runs/29932)
