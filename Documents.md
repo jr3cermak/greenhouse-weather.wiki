@@ -6,7 +6,7 @@ A consolidated parts list for this project can be found [here](https://github.co
 ### [DS18B20](https://www.adafruit.com/product/381) waterproof temperature sensor
 This requires two libraries.  [OneWire](http://www.pjrc.com/teensy/td_libs_OneWire.html) and [Dallas Temperature Control Library](http://www.milesburton.com/?title=Dallas_Temperature_Control_Library).  Do not forget the 4.7k ohm resistor to provide a signal pull up from DATA to VCC.  
 * [Integration](https://github.com/jr3cermak/greenhouse-weather/wiki/Integration-DS18B20) 
-### [SHT10](https://www.adafruit.com/product/1298)
+### [SHT10](https://www.adafruit.com/product/1298) temperature/moisture sensor
 * [Integration](https://github.com/jr3cermak/greenhouse-weather/wiki/Integration-SHT10)
 ## Arduino
 ### [Mega 2560](https://www.arduino.cc/en/Main/arduinoBoardMega2560)
