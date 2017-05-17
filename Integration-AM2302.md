@@ -12,5 +12,7 @@ With the product facing you (see photos in hookup guide above), the pins from le
 Arduino Mega 2560
 5V : to P1(VCC)
 GND: to P4(Ground)
-A12: to P2(Data out) 
+A12: to P2(Data out)
+
+NOTE: Do not forget the 10k ohm pull up resistor between A12 and VCC.
 ```
