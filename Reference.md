@@ -1,4 +1,4 @@
-# References
+# Reference
 Good references found along the way while trying to complete this project.
 
 # Particle Community Forum
@@ -32,10 +32,21 @@ Good references found along the way while trying to complete this project.
 * [Electronic Engineering](http://www.petervis.com/Electronics.html)
 * [Databook Library](http://www.petervis.com/electronics/Vis_Data_Book_Library.html)
 
-# General links
+# General
 * [Particle Firmware ChangeLog](https://github.com/spark/firmware/blob/develop/CHANGELOG.md)
 * [High-Power Control: Arduino + N-Channel MOSFET](http://bildr.org/2012/03/rfp30n06le-arduino/)
+* [socat: Multipurpose relay](http://www.dest-unreach.org/socat/)
+  * Create multiple serial streams for programs/devices
+
+# Arduino
+* [Bit Math Tutorial](http://playground.arduino.cc/Code/BitMath)
 
 # Hardware
 ## I2C
 * [ControlEverything](https://shop.controleverything.com/)
+
+# Weather
+* [ASOS Users Guide](http://www.nws.noaa.gov/asos/pdfs/aum-toc.pdf)
+  * Guidance on how to read sensor values important for weather logging
+* [Wind Run](http://westjuneau.com/weather/windrun.htm)
+  * Calculation of amount of wind passing though a particular point using measured wind speed
