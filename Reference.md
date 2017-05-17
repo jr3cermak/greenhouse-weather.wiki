@@ -5,6 +5,7 @@ Good references found along the way while trying to complete this project.
 ## Similar/related project information
 * [Multifunction Greenhouse Controller](https://community.particle.io/t/designing-a-multifuction-greenhouse-controller/30912/5)
   * [MQTT](https://mosquitto.org/)
+    * [Subscribe/Sleep issue](https://community.particle.io/t/electron-mqtt-subscribe-and-sleep-mode/32895)
   * [Node-Red](https://nodered.org/)
     * [big-timer](http://tech.scargill.net/big-timer/)
 * [Weather Station Project](https://community.particle.io/t/weather-station-project/399)
