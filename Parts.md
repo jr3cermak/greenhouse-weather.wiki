@@ -25,7 +25,9 @@ WRL-12847          SparkFun               (2) XBee Shield
 # Part links
 * [95Y0639](https://www.newark.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15003)
 * [AM2302](https://www.adafruit.com/product/393) or [DHT22](https://www.adafruit.com/product/385)
+* [FW0814](http://whalepumps.com/marine/product.aspx?Product_ID=10047)
 * [LM2596](http://www.droking.com/drok-great-handy-volt-buck-converter-with-voltmeter-creates-easy-convenient-voltage-regulation/)
+* [PF31089](https://www.amazon.com/Powerfit-AP31076-Sediment-Attachment-Pressure/dp/B00DY0SVI6)
 * [TS-45](http://www.morningstarcorp.com/products/tristar/)
 * [WRL-00558](https://www.sparkfun.com/products/558)
 * [WRL-10416](https://www.sparkfun.com/products/10416)
@@ -33,6 +35,11 @@ WRL-12847          SparkFun               (2) XBee Shield
 * [WRL-12847](https://www.sparkfun.com/products/12847)
 
 # Vendors
+* [adafruit](https://www.adafruit.com/)
 * [DROK](http://www.droking.com/)
+* [La Crosse Technology](http://www.lacrossetechnology.com/)
 * [Morningstar](http://www.morningstarcorp.com/)
+* [Newark](http://www.newark.com/)
 * [Particle](https://www.particle.io/)
+* [SparkFun](https://www.sparkfun.com/)
+* [WHALE](http://whalepumps.com/)
