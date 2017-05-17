@@ -8,6 +8,7 @@ PartID             Vendor                 Description
 95Y0639            Newark element14       BBBWL-SC-562 BeagleBone Black Wireless, WiFi and Bluetooth, AM335x
 AM2302             adafruit               Temperature-humidity sensor (wired DHT22)
 DEV-11061          SparkFun               Arduino Mega 2560 R3
+DEV-13975          SparkFun               RedBoard
 FW0814             WHALE                  WaterMaster Automatic Pressure Pump - 8L - 30PSI - 12V
 LM2596             DROK                   DC Volt Buck Converter with Voltmeter
 PF31089            PowerFit               Garden Hose Inlet Filter
@@ -26,6 +27,8 @@ WRL-12847          SparkFun               (2) XBee Shield
 # Part links
 * [95Y0639](https://www.newark.com/webapp/wcs/stores/servlet/ProductDisplay?catalogId=15003)
 * [AM2302](https://www.adafruit.com/product/393) or [DHT22](https://www.adafruit.com/product/385)
+* [DEV-11061](https://www.sparkfun.com/products/11061)
+* [DEV-13975](https://www.sparkfun.com/products/13975)
 * [FW0814](http://whalepumps.com/marine/product.aspx?Product_ID=10047)
 * [LM2596](http://www.droking.com/drok-great-handy-volt-buck-converter-with-voltmeter-creates-easy-convenient-voltage-regulation/)
 * [PF31089](https://www.amazon.com/Powerfit-AP31076-Sediment-Attachment-Pressure/dp/B00DY0SVI6)
