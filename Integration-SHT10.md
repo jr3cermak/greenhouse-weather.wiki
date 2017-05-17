@@ -62,3 +62,4 @@ SHT10 Soil Mosture/Temperature Read Test
 * The temperature sensor seems to have a large time constant.  It takes a long time to respond to changes.
 * [Operational notes](https://github.com/practicalarduino/SHT1x)
 * The domain practicalarduino.com does not seem to exist anymore.
+* LESSON LEARNED: If a sensor says it is two wire, this does not mean it is truly I2C compatible.
