@@ -9,7 +9,11 @@ Good references found along the way while trying to complete this project.
     * [big-timer](http://tech.scargill.net/big-timer/)
 * [Weather Station Project](https://community.particle.io/t/weather-station-project/399)
 * [Record rain in deep sleep?](https://community.particle.io/t/how-to-keep-track-of-rain-with-photon-and-deep-sleep/19439/6)
-* [Watchdog](https://community.particle.io/t/code-not-working-after-15-days-in-the-field/32767)
+* Watchdog
+  * [Code not working](https://community.particle.io/t/code-not-working-after-15-days-in-the-field/32767)
+  * [Another test](https://community.particle.io/t/im-trying-to-test-the-application-watchdog/32403/22)
+* [Electron not booting after battery discharge](https://community.particle.io/t/bug-bounty-electron-not-booting-after-battery-discharges-completely/25043/69)
+  * Recommendation to go to deep sleep when battery gets critical
 ## Parts
 * [Brass Liquid Solenoid](https://community.particle.io/t/using-brass-liquid-solenoid-valve-from-a-photon/32707)
   * [MOSFET](https://www.sparkfun.com/products/10213)
@@ -19,6 +23,7 @@ Good references found along the way while trying to complete this project.
 * [Measuring time between pump runs](https://community.particle.io/t/measuring-time-between-pump-runs/29932)
 ### Photon
 * [Antenna selection](https://docs.particle.io/reference/firmware/photon/#selectantenna-antenna-)
+* [Logging](https://docs.particle.io/reference/firmware/photon/#logging)
 ### General pitfalls
 * [Stack overflow](https://community.particle.io/t/wifi-lost-when-stack-grows-too-large/32699)
 
