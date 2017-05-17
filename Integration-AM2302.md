@@ -3,7 +3,7 @@ Integration of the AM2302 sensor.  Also may be referred to as a DHT22.
 # Arduino
 There is a great [hookup guide](https://learn.adafruit.com/dht?view=all) at adafruit for this sensor.  NOTE: This sensor will use one analog pin.
 ## Hookup (temporary)
-With the product facing you, the pins from left to right are:
+With the product facing you (see photos in hookup guide above), the pins from left to right are:
 * P1: VCC
 * P2: Data out
 * P3: This pin is not used
