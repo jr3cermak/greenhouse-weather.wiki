@@ -14,5 +14,5 @@ Arduino Mega 2560
 GND: to P4(Ground)
 D3x: to P2(Data out)
 
-NOTE: Do not forget the 10k ohm pull up resistor between A12 and VCC.
+NOTE: Do not forget the 10k ohm pull up resistor between the selected digital pin and VCC.
 ```
