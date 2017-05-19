@@ -4,9 +4,11 @@ Quick table
 ```
 PartID             Vendor                 Description
 ------             ------                 -----------
+757                adafruit               4-channel I2C-safe Bi-directional Logic Level Converter - BSS138
 925-1418           La Crosse Technology   Sensor Protection Shield with Mount
 95Y0639            Newark element14       BBBWL-SC-562 BeagleBone Black Wireless, WiFi and Bluetooth, AM335x
 AM2302             adafruit               Temperature-humidity sensor (wired DHT22)
+BOB-12009          SparkFun               Logic Level Converter - Bi-Directional
 DEV-11061          SparkFun               Arduino Mega 2560 R3
 DEV-13975          SparkFun               RedBoard
 FW0814             WHALE                  WaterMaster Automatic Pressure Pump - 8L - 30PSI - 12V
