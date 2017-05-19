@@ -12,6 +12,7 @@ BOB-12009          SparkFun               Logic Level Converter - Bi-Directional
 DEV-11061          SparkFun               Arduino Mega 2560 R3
 DEV-13975          SparkFun               RedBoard
 FW0814             WHALE                  WaterMaster Automatic Pressure Pump - 8L - 30PSI - 12V
+KC50T              Kyocera                50 watt solar panel
 LM2596             DROK                   DC Volt Buck Converter with Voltmeter
 PF31089            PowerFit               Garden Hose Inlet Filter
 SHT10              adafruit               Soil Temperature/Moisture Sensor
@@ -20,9 +21,10 @@ WRL-00558          SparkFun               (2) 2.4GHz Duck Antenna RP-SMA - Large
 WRL-10416          SparkFun               (2) XBee 2mW RPSMA - Series 2 (ZigBee Mesh)
 WRL-11812          SparkFun               XBee Explorer USB
 WRL-12847          SparkFun               (2) XBee Shield
-                   Particle               Electron
+                   Particle               (2) Electron
                    Particle               Electron Sensor Kit
                    Particle               Photon
+                   Particle               (2) Relay Board
 ??                 ??                     Float Switch w / 10 ft Cable, Septic System, Sump Pump, Water Tank
 ??                 ??                     12VDC xxxAh car/sealed battery (main power)
 ```
